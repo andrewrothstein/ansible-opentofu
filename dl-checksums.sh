@@ -38,25 +38,31 @@ dl_ver() {
     local url=$MIRROR/v$ver/$checksums
 
     local lchecksums=$DIR/$checksums
-    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
+    if ! curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
+    then
+        echo "failed to download $url" >&2
+        exit 1
+    fi
 
-    printf "  # %s\n" $url
-    printf "  '%s':\n" $ver
+    printf "  # %s\n" "$url"
+    printf "  '%s':\n" "$ver"
 
-    dl $ver $lchecksums darwin amd64
-    dl $ver $lchecksums darwin arm64
-    dl $ver $lchecksums freebsd arm
-    dl $ver $lchecksums freebsd 386
-    dl $ver $lchecksums freebsd amd64
-    dl $ver $lchecksums linux 386
-    dl $ver $lchecksums linux amd64
-    dl $ver $lchecksums linux arm
-    dl $ver $lchecksums linux arm64
-    dl $ver $lchecksums openbsd 386
-    dl $ver $lchecksums openbsd amd64
-    dl $ver $lchecksums solaris amd64
-    dl $ver $lchecksums windows 386
-    dl $ver $lchecksums windows amd64
+    dl "$ver" "$lchecksums" darwin amd64
+    dl "$ver" "$lchecksums" darwin arm64
+    dl "$ver" "$lchecksums" freebsd arm
+    dl "$ver" "$lchecksums" freebsd 386
+    dl "$ver" "$lchecksums" freebsd amd64
+    dl "$ver" "$lchecksums" linux 386
+    dl "$ver" "$lchecksums" linux amd64
+    dl "$ver" "$lchecksums" linux arm
+    dl "$ver" "$lchecksums" linux arm64
+    dl "$ver" "$lchecksums" openbsd 386
+    dl "$ver" "$lchecksums" openbsd amd64
+    dl "$ver" "$lchecksums" solaris amd64
+    dl "$ver" "$lchecksums" windows 386
+    dl "$ver" "$lchecksums" windows amd64
 }
 
-dl_ver ${1:-1.13.11}
+for v in "${@:-1.13.12}"; do
+    dl_ver "$v"
+done

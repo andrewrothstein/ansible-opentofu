@@ -1,5 +1,5 @@
 ---
-opentofu_ver: 1.13.11
+opentofu_ver: 1.13.12
 opentofu_mirror: https://github.com/opentofu/opentofu/releases/download
 opentofu_arch_map:
   aarch64: arm64
@@ -1268,6 +1268,36 @@ opentofu_checksums:
     windows_386: sha256:498f48f9d07e7d6ab63b0512dc384ace6665d589a46f748d876bcf27fff0c332
     # https://github.com/opentofu/opentofu/releases/download/v1.10.9/tofu_1.10.9_windows_amd64.zip
     windows_amd64: sha256:c68f4055e161a7ed4bbb59e9bdeb45bbe3c1ed54ab9122d64e4c5fd5b7eca9b0
+  # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_SHA256SUMS
+  '1.10.10':
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_darwin_amd64.zip
+    darwin_amd64: sha256:2afb80851b557b39d2b950e2cb87536ce2895e12357d3f0e643cdbc907a6af51
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_darwin_arm64.zip
+    darwin_arm64: sha256:9acde339e44eb4f9f35e5573e8584d9b26f9fcbc402f3ca76927b1aa607b4f55
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_freebsd_arm.zip
+    freebsd_arm: sha256:6a8d8bd94c0ad728089a5ef9fb8db97fde3024a812a027f6d57622059a1615ff
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_freebsd_386.zip
+    freebsd_386: sha256:abf5b68948aa2be5b4ff7afc5974be219db03699c632ff8d266dd177f69bf2f3
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_freebsd_amd64.zip
+    freebsd_amd64: sha256:14f411f94d5a8f1e8e04af82aa022edff28e08f99523d9afdf5385711e69340d
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_linux_386.zip
+    linux_386: sha256:eb2f01e470e3601964bd7b613002b8733cb2f66ee15fbb3e58027873885836d6
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_linux_amd64.zip
+    linux_amd64: sha256:6c839b92be842e190083a1616226191f6d61bc4b7be5f5a30f09851b5318234c
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_linux_arm.zip
+    linux_arm: sha256:61b125284ab818cd27f7ec06fbbf90631c3620ef154d7c830429be7802ffa424
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_linux_arm64.zip
+    linux_arm64: sha256:936ff281d42fe34e01da5bf334ad15b65aa80175b3f4a34adffefba963cd2590
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_openbsd_386.zip
+    openbsd_386: sha256:39befef155eb3fe021f896fada15a797aead4b4fcc4d34d3683f5310330b1bae
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_openbsd_amd64.zip
+    openbsd_amd64: sha256:c542eb3521da8cd76cc057dae655d1c44819975f8837f9ff6327363a5f30fb8c
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_solaris_amd64.zip
+    solaris_amd64: sha256:8667d94cb38bbdd076b8a1bd26cda4656dfd06ca68d015e0be1ea0c31bdcc6bc
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_windows_386.zip
+    windows_386: sha256:4722fc6236d87eadfe66e442cfeb381cc090b72de521186d9f0a2574e75c7162
+    # https://github.com/opentofu/opentofu/releases/download/v1.10.10/tofu_1.10.10_windows_amd64.zip
+    windows_amd64: sha256:ea5b31cf6c6d37d0c6a0a639bed4ce46bc9686ad82fadfca7754c46bf6f4edb5
   # https://github.com/opentofu/opentofu/releases/download/v1.11.0/tofu_1.11.0_SHA256SUMS
   '1.11.0':
     # https://github.com/opentofu/opentofu/releases/download/v1.11.0/tofu_1.11.0_darwin_amd64.zip
@@ -2104,6 +2134,34 @@ opentofu_checksums:
     windows_386: sha256:d3fffc50a90e6126feead4fe9f667f8d3224ff91b9b5bfd8acc9edfa8ad4c1b5
     # https://github.com/opentofu/opentofu/releases/download/v1.12.13/tofu_1.12.13_windows_amd64.zip
     windows_amd64: sha256:e435ed246eaef1f0bb9fe331c52d3da9f6e20cd0fbb16f6f7c39d6d3bf082664
+  # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_SHA256SUMS
+  '1.12.14':
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_darwin_amd64.zip
+    darwin_amd64: sha256:e847e52e7d8f20fc33db52260d0457ba7f80fdc1f5b0d2421aacdbeee252a886
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_darwin_arm64.zip
+    darwin_arm64: sha256:0a1203d959ba2695206187a1b5bf035a52fd9a03d90d2a4f5a42ebd67d7042a9
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_freebsd_arm.zip
+    freebsd_arm: sha256:cae317a3bcdd83a60d09cacead99834a81409b62fe965b8650c12efa682e5953
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_freebsd_386.zip
+    freebsd_386: sha256:5c83a9e5fa5ba58c6a619294d5b4b160d76f5544d582f00c4fc3ba10ea217aea
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_freebsd_amd64.zip
+    freebsd_amd64: sha256:81f1fd887f66d1c324a4aec2c5724dbff2950dfd5defd636d0a516799c0453b4
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_linux_386.zip
+    linux_386: sha256:fa2b52d2492ae6b81fe22da91e5a38ad867426cac335a925ae23816ec2dc3ec6
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_linux_amd64.zip
+    linux_amd64: sha256:2754afa1695610074af722b37ac85dc7c8d7af52e0b6b5c0c8a0bfa036959da8
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_linux_arm.zip
+    linux_arm: sha256:66d49ff1a5f8d2c514f3ece7f260ba1685b480438090779b2331713e30355772
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_linux_arm64.zip
+    linux_arm64: sha256:ded6340c6042e6aeddb611e0e316b224bf998839da3ea76e304e4bca7ada23bf
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_openbsd_amd64.zip
+    openbsd_amd64: sha256:43dabc13d4f5bcb48d8fe047f42b9969e9fbf0eb7899cbc1da9ae2364e4869df
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_solaris_amd64.zip
+    solaris_amd64: sha256:0718b03bdf2d051ef4c3b7ab75cd6d4e0ab0282096860746abe56a1042cdd246
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_windows_386.zip
+    windows_386: sha256:7f467c0bca33efe77d788585681e3303fe9e9f4df2ff315259e0d30c87a96af3
+    # https://github.com/opentofu/opentofu/releases/download/v1.12.14/tofu_1.12.14_windows_amd64.zip
+    windows_amd64: sha256:a8ca0452ca8d608d75a57dcdae0dff5d1b4960343e4d1843487139c9f828ab16
   # https://github.com/opentofu/opentofu/releases/download/v1.13.0/tofu_1.13.0_SHA256SUMS
   '1.13.0':
     # https://github.com/opentofu/opentofu/releases/download/v1.13.0/tofu_1.13.0_darwin_amd64.zip
@@ -2306,3 +2364,31 @@ opentofu_checksums:
     windows_386: sha256:746321a4e7e0f4e704819e8466b4c3619016a381d3c5d87909747d3653778f5d
     # https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip
     windows_amd64: sha256:69c12bbd6b32a1f65bf7450a81085beae105ba40a06fc9d71f3009eac91182f0
+  # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS
+  '1.13.12':
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip
+    darwin_amd64: sha256:2c49affe9dee02d066c03ea3c5f50222e89d3116bde0153029f6ce4d9295d033
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip
+    darwin_arm64: sha256:bf62a19ec5c3b3fbaf7209240abdb6a93e0d446b105977a82c37734799c52151
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip
+    freebsd_arm: sha256:1700918cd96ca835ee3ae863767c82a79d88580372013aa92378ed81e32a90b8
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip
+    freebsd_386: sha256:cf2ff1f3c8285b52d700d8c204fbc58e4f9c18f86bf8d9403b7f84fb9c5b48a7
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip
+    freebsd_amd64: sha256:9d373afc3c44dcaa3599261fa6d6102f0de85a351fd55d631666438d7751df0e
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip
+    linux_386: sha256:7eecc5d93a93368e51345af170e1a5d8ee59d54c30f8879bf81616c522317d01
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip
+    linux_amd64: sha256:8b3aaaedb04ee0744419d9af85b19f86f7c2e9573c1624bb6cadd3d7ed4634db
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip
+    linux_arm: sha256:be2b42e03f5fbc25dee1206d5b4f35dfd09340c7c1f4ca933c994b78119e1761
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip
+    linux_arm64: sha256:b7e63253f186194c3b6f3a394dc6b80ee3eda728d65014997cc38cec9d40f6cc
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip
+    openbsd_amd64: sha256:1b09cb3afd456d5ed13d3de38393f1939ab25897dd8f323b04deb5ea8aae20a8
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip
+    solaris_amd64: sha256:7fdf0bbba240d8c0f0bb87387a2283fe1b4dd3a047e6d79e4c760488a493d05e
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip
+    windows_386: sha256:e50239362bb97170fe7faa69237fa8517bc88be349ed7fdf6d8fd47deee4382d
+    # https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip
+    windows_amd64: sha256:94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489
