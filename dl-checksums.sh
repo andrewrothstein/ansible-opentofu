@@ -63,6 +63,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows amd64
 }
 
-for v in "${@:-1.13.12}"; do
+for v in "${@:-1.13.13}"; do
     dl_ver "$v"
 done
